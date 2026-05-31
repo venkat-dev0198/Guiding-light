@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guiding Light - Online emotional support and therapy platform. A mother's compassion, a safe space for all. We hold the space, you heal at your pace. 100% Free, confidential listening, emotional regulation, and personal growth for everyone, everywhere.">
+  <meta name="keywords" content="emotional support, therapy, confidential listening, safe space, mental health, free support, teenagers support, adult therapy, grief support, compassion">
+  <meta name="author" content="Guiding Light">
+  <title>Guiding Light — Emotional Support & Therapy Platform</title>
+
+  <!-- Google Fonts Pairing -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for clean social icon outlines (optional but we will draw beautiful SVGs or pure CSS) -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header id="main-header">
+    <div class="header-container">
+      <a href="#home" class="logo-area" aria-label="Guiding Light Home">
+        <!-- SVG Lighthouse Logo -->
+        <svg class="lighthouse-logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="48" stroke="var(--gold-color)" stroke-width="2" fill="var(--navy-color)" />
+          <!-- Rays of Light -->
+          <path d="M50 35 L10 10 M50 35 L90 10" stroke="var(--gold-color)" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+          <path d="M50 35 L5 40 M50 35 L95 40" stroke="var(--gold-color)" stroke-width="1.5" stroke-linecap="round" opacity="0.4" />
+          <polygon points="45,80 55,80 53,40 47,40" fill="var(--cream-color)" />
+          <polygon points="43,80 57,80 57,83 43,83" fill="var(--gold-color)" />
+          <!-- Light chamber -->
+          <rect x="46" y="32" width="8" height="8" fill="var(--gold-color)" rx="1" />
+          <circle cx="50" cy="36" r="3" fill="#FFF" class="glowing-bulb" />
+          <path d="M45 32 Q50 25 55 32 Z" fill="var(--navy-color)" stroke="var(--gold-color)" stroke-width="1" />
+        </svg>
+        <div class="logo-text-group">
+          <span class="logo-title">Guiding Light</span>
+          <span class="logo-tagline">For Every Heart. At Every Stage.</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav links -->
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#who-we-serve" class="nav-link">Who We Serve</a>
+        <a href="#what-to-share" class="nav-link">What You Can Share</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-cta-group">
+        <a href="#contact" class="cta-button pulse-glowing">Talk to Us — It's Free</a>
+        <!-- Mobile hamburger menu button -->
+        <button class="mobile-nav-toggle" aria-label="Toggle Navigation menu" aria-expanded="false">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-drawer" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <span class="logo-title">Guiding Light</span>
+      <button class="mobile-drawer-close" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="mobile-drawer-links">
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#who-we-serve" class="mobile-nav-link">Who We Serve</a>
+      <a href="#what-to-share" class="mobile-nav-link">What You Can Share</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+      <a href="#contact" class="mobile-drawer-cta">Talk to Us — It's Free</a>
+    </nav>
+  </div>
+  <div class="mobile-drawer-overlay"></div>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="hero-parallax-bg"></div>
+    <div class="hero-wave-overlay"></div>
+    
+    <!-- Beautiful floating background heart icon with gentle pulse animation -->
+    <div class="hero-deco-heart-pulsing" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="rgba(192, 57, 43, 0.05)" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+      </svg>
+    </div>
+    
+    <div class="hero-content-wrapper">
+      <div class="hero-left reveal-fade-up">
+        <div class="badge-new-era">
+          <span class="pulse-dot"></span> Online Support & Listening
+        </div>
+        <h1 class="hero-headline">Compassion.<br><span class="highlight-gold">Connection.</span> Clarity.</h1>
+        <p class="hero-subheadline">A space to heal, grow and glow. Professional, warm and understanding emotional care when you need it most.</p>
+        <div class="hero-buttons">
+          <a href="https://wa.me/919393997961?text=Hello%20Guiding%20Light%2C%20I%20would%20like%20to%20talk%20to%20someone." target="_blank" rel="noopener noreferrer" class="hero-btn-whatsapp-cta">
+            <svg viewBox="0 0 24 24" class="btn-whatsapp-icon" fill="currentColor" xmlns="http://www.w3.org/2000/svg" style="width:18px;height:18px;display:inline-block;vertical-align:middle;margin-right:8px;">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.966a9.774 9.774 0 0 0-6.973-2.889C6.2 1.01 1.774 5.38 1.77 10.81c-.001 1.73.476 3.41 1.381 4.873l-.992 3.624 3.898-.953zm11.215-6.242c-.3-.15-1.772-.875-2.046-.975-.276-.1-.476-.15-.676.15-.2.3-.775.975-.95 1.175-.175.2-.35.225-.65.075-.3-.15-1.265-.467-2.41-1.485-.89-.795-1.778-1.665-2.078-.175-.3-.018-.462.13-.61.135-.133.3-.35.45-.525.15-.175.2-.3.3-.5.1-.2.05-.375-.025-.525-.075-.15-.676-1.625-.926-2.225-.244-.589-.487-.51-.676-.52-.175-.01-.375-.01-.575-.01-.2 0-.525.075-.8.375-.275.3-1.05 1.025-1.05 2.5 0 1.475 1.075 2.9 1.225 3.1.15.2 2.11 3.22 5.11 4.52.714.31 1.27.495 1.703.633.717.228 1.368.196 1.884.119.575-.085 1.772-.725 2.022-1.425.25-.7.25-1.3 0-1.425-.075-.125-.275-.225-.575-.375z"/>
+            </svg>💬 Chat on WhatsApp — It's Free
+          </a>
+          <a href="#about" class="hero-btn-secondary">Learn More</a>
+        </div>
+      </div>
+      
+      <div class="hero-right reveal-fade-up">
+        <div class="hero-parallax-wrapper">
+          <!-- Badge inside a hand-drawn heart shape -->
+          <div class="heart-badge-container">
+            <svg class="hand-drawn-heart" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M50 88 C 40 76, 12 55, 12 35 C 12 20, 26 10, 42 16 C 45 17.5, 48 20, 50 22 C 52 20, 55 17.5, 58 16 C 74 10, 88 20, 88 35 C 88 55, 60 76, 50 88 Z" 
+                stroke="var(--gold-color)" 
+                stroke-width="2.5" 
+                stroke-dasharray="350" 
+                stroke-dashoffset="0" 
+                fill="rgba(10, 25, 49, 0.85)" />
+              <path d="M50 85 C 41 74, 15 54, 15 35 C 15 22, 27 12, 42 18" 
+                stroke="var(--cream-color)" 
+                stroke-width="1" 
+                stroke-dasharray="150" 
+                stroke-dashoffset="0" 
+                opacity="0.5" />
+            </svg>
+            <div class="heart-badge-text">
+              <svg class="mini-heart-pulse" viewBox="0 0 24 24" fill="var(--red-accent)">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+              <p class="badge-title">A Mother's Compassion.</p>
+              <p class="badge-subtitle">A Safe Space for All.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Down Animated Arrow -->
+    <a href="#about" class="scroll-down-arrow" aria-label="Scroll to About Section">
+      <span class="arrow-text">Explore Light</span>
+      <svg viewBox="0 0 24 24" fill="none" class="arrow-svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="12" y1="5" x2="12" y2="19"></line>
+        <polyline points="19 12 12 19 5 12"></polyline>
+      </svg>
+    </a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section scroll-reveal">
+    <div class="about-container">
+      
+      <!-- Left Column: Two Figures Embraced Logo -->
+      <div class="about-media-col reveal-left">
+        <div class="logo-box">
+          <svg class="embrace-logo-svg" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="gold-cream-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="var(--gold-color)" />
+                <stop offset="100%" stop-color="#F3D188" />
+              </linearGradient>
+              <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+                <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="var(--gold-color)" flood-opacity="0.3"/>
+              </filter>
+            </defs>
+            <!-- Circle Ring -->
+            <circle cx="100" cy="100" r="85" stroke="var(--gold-color)" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+            <!-- Abstract embracing figures with leaf/hand motif -->
+            <!-- Left Figure (Blue/Green/Warm theme leaf background) -->
+            <path d="M65,145 C65,100 80,75 100,75 C102,75 104,76 106,77 C95,95 90,115 95,145" fill="none" stroke="var(--gold-color)" stroke-width="3" stroke-linecap="round"/>
+            <!-- Right Figure -->
+            <path d="M135,145 C135,100 120,75 100,75 C98,75 96,76 94,77 C105,95 110,115 105,145" fill="none" stroke="var(--gold-color)" stroke-width="3" stroke-linecap="round"/>
+            <!-- Leaves growing out (nature motif) -->
+            <path d="M100,75 Q100,45 115,35 Q105,55 100,75" fill="url(#gold-cream-grad)" opacity="0.9"/>
+            <path d="M100,75 Q100,48 85,38 Q95,58 100,75" fill="var(--cream-color)" opacity="0.8"/>
+            
+            <!-- Left Figure Head -->
+            <circle cx="85" cy="70" r="10" fill="var(--cream-color)" stroke="var(--gold-color)" stroke-width="1.5"/>
+            <!-- Right Figure Head -->
+            <circle cx="115" cy="70" r="10" fill="var(--gold-color)" filter="url(#glow)"/>
+            
+            <!-- Outer embracing arm paths -->
+            <path d="M72,105 Q100,90 128,105" stroke="var(--gold-color)" stroke-width="2" stroke-linecap="round" fill="none"/>
+            <path d="M68,115 Q100,135 132,115" stroke="var(--cream-color)" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.7"/>
+          </svg>
+          <div class="logo-box-glow"></div>
+        </div>
+      </div>
+      
+      <!-- Right Column: Staggered text -->
+      <div class="about-text-col reveal-right">
+        <span class="section-tagline">About Our Light</span>
+        <h2 class="section-title">
+          Every One. Every Story.<br>
+          <span class="animated-underline">Every One's Feelings Matter.</span>
+        </h2>
+        <div class="staggered-text-block">
+          <p class="about-p bold-text text-item-1">You are not alone. You are heard. You are enough.</p>
+          <p class="about-p text-item-2">A Mother's Heart. A Healer's Presence. A Light for Your Path.</p>
+          <p class="about-p text-item-3">Compassionate, judgment-free support focused deeply on your mind, heart, and soul. We walk with you through every bump, valley, and peak.</p>
+          <div class="about-tagline-quote text-item-4">
+            <span class="quote-sign">&ldquo;</span>
+            <p class="tagline-italic">Listening with love. Guiding with care. Inspiring for life.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Free Badge Section (Full width banner) -->
+  <section class="free-badge-section scroll-reveal">
+    <div class="free-badge-container">
+      <div class="free-badge-left">
+        <!-- Animated Counter Area -->
+        <div class="counter-display">
+          <span class="counter-number" id="free-counter">0</span>
+          <span class="counter-suffix">%</span>
+          <span class="counter-label">FREE</span>
+        </div>
+        <div class="globe-anim-wrapper">
+          <div class="pulse-ring"></div>
+          <div class="pulse-ring delay-1"></div>
+          <svg class="globe-svg-icon" viewBox="0 0 24 24" fill="none" stroke="var(--gold-color)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            <path d="M2 12h20"></path>
+          </svg>
+        </div>
+      </div>
+      <div class="free-badge-right">
+        <h3 class="free-badge-title">For Everyone, Everywhere</h3>
+        <p class="free-badge-text">No judgment. Only understanding. No cost. Only care.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How We Help Section -->
+  <section id="how-we-help" class="how-we-help-section scroll-reveal">
+    <div class="section-center-header">
+      <span class="section-tagline">Our Core Competencies</span>
+      <h2 class="section-title">We Hold the Space — You Heal at Your Pace</h2>
+      <div class="title-divider-line"></div>
+    </div>
+    
+    <div class="help-cards-grid">
+      
+      <!-- Card 1 -->
+      <div class="help-card reveal-fade-up">
+        <div class="card-inner">
+          <div class="card-front">
+            <div class="card-icon-area">
+              <span class="emoji-icon">💛</span>
+            </div>
+            <h3>Compassionate Listening</h3>
+            <p>A deep, empathetic space where you can share without fear of criticism or labels.</p>
+            <span class="card-hover-hint">Hover to explore &rarr;</span>
+          </div>
+          <div class="card-back">
+            <h3>Listening With Love</h3>
+            <p>Our experienced listeners pay close attention to your underlying needs, offering gentle validation and warm encouragement to help you feel lighter.</p>
+            <a href="#contact" class="card-back-cta">Begin Sharing</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="help-card reveal-fade-up">
+        <div class="card-inner">
+          <div class="card-front">
+            <div class="card-icon-area">
+              <span class="emoji-icon">🌿</span>
+            </div>
+            <h3>Emotional Regulation</h3>
+            <p>Learn practical strategies to anchor yourself amidst storms of anxiety, fear, or grief.</p>
+            <span class="card-hover-hint">Hover to explore &rarr;</span>
+          </div>
+          <div class="card-back">
+            <h3>Find Your Balance</h3>
+            <p>Receive step-by-step guidance on breathing, physical anchoring, and emotional parsing to help you regain peace in challenging times.</p>
+            <a href="#contact" class="card-back-cta">Find Peace</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="help-card reveal-fade-up">
+        <div class="card-inner">
+          <div class="card-front">
+            <div class="card-icon-area">
+              <span class="emoji-icon">🌱</span>
+            </div>
+            <h3>Personal Growth</h3>
+            <p>Uncover your inner strengths, rebuild confidence, and design your path forward.</p>
+            <span class="card-hover-hint">Hover to explore &rarr;</span>
+          </div>
+          <div class="card-back">
+            <h3>Glow & Rise</h3>
+            <p>Translate life's struggles into milestones of deep self-understanding, purpose-driven decisions, and sustainable happiness.</p>
+            <a href="#contact" class="card-back-cta">Start Growing</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="help-card reveal-fade-up">
+        <div class="card-inner">
+          <div class="card-front">
+            <div class="card-icon-area">
+              <span class="emoji-icon">🛡️</span>
+            </div>
+            <h3>Safe & Confidential</h3>
+            <p>Every conversation is fully protected, ensuring absolute safety for your heart.</p>
+            <span class="card-hover-hint">Hover to explore &rarr;</span>
+          </div>
+          <div class="card-back">
+            <h3>Strict Privacy</h3>
+            <p>We honor your trust. No shared logs, no judgment. A secure sanctuary where your identity and words are fully guarded.</p>
+            <a href="#contact" class="card-back-cta">Trust Us</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="help-card reveal-fade-up">
+        <div class="card-inner">
+          <div class="card-front">
+            <div class="card-icon-area">
+              <span class="emoji-icon">👥</span>
+            </div>
+            <h3>For All Walks of Life</h3>
+            <p>Welcoming support tailored for all ages, backgrounds, and emotional stages.</p>
+            <span class="card-hover-hint">Hover to explore &rarr;</span>
+          </div>
+          <div class="card-back">
+            <h3>Inclusive Care</h3>
+            <p>No matter where you are in the world, what you identify as, or what age you are: you belong here, and your voice matters.</p>
+            <a href="#contact" class="card-back-cta">Join Us</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Who We Serve Section -->
+  <section id="who-we-serve" class="who-we-serve-section scroll-reveal">
+    <div class="section-center-header">
+      <span class="section-tagline">Our Welcoming Circles</span>
+      <h2 class="section-title">A Safe Space to Share, Heal and Rise Together</h2>
+      <div class="title-divider-line"></div>
+    </div>
+
+    <div class="serve-grid">
+      <!-- Teenagers -->
+      <div class="serve-card reveal-slide-in">
+        <div class="serve-illustration-wrapper">
+          <div class="serve-overlay overlay-teen"></div>
+          <!-- Silhouette SVG for Teen -->
+          <svg class="serve-silhouette" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="48" fill="var(--navy-color)" />
+            <!-- Teenager looking at stars -->
+            <path d="M30,85 C35,65 42,60 48,58 C45,55 42,50 42,44 C42,36 48,32 54,34 C58,35 60,39 60,44 C60,50 57,55 54,58 C62,60 68,68 72,85" fill="var(--cream-color)" />
+            <circle cx="54" cy="42" r="3.5" fill="var(--navy-color)" />
+            <!-- Star SVG elements -->
+            <polygon points="75,20 77,25 82,25 78,28 80,33 75,30 70,33 72,28 68,25 73,25" fill="var(--gold-color)" />
+            <polygon points="25,30 26,32 29,32 27,34 28,37 25,35 22,37 23,34 21,32 24,32" fill="var(--gold-color)" opacity="0.6" />
+          </svg>
+        </div>
+        <div class="serve-info">
+          <h3>Teenagers</h3>
+          <p class="serve-details">Navigate intense emotions, school stress, peer pressure, self-worth, and identity in complete confidence.</p>
+          <a href="https://wa.me/919393997961?text=Hi%2C%20I%20am%20a%20teenager%20and%20need%20support" target="_blank" rel="noopener noreferrer" class="serve-card-whatsapp-btn">Start Chatting →</a>
+        </div>
+      </div>
+
+      <!-- Young Adults -->
+      <div class="serve-card reveal-slide-in">
+        <div class="serve-illustration-wrapper">
+          <div class="serve-overlay overlay-young-adult"></div>
+          <!-- Silhouette SVG for Young Adult -->
+          <svg class="serve-silhouette" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="48" fill="var(--navy-color)" />
+            <!-- Silhouette reaching for mountain peak -->
+            <path d="M10,90 Q40,60 65,90 Z" fill="var(--gold-color)" opacity="0.4" />
+            <path d="M35,90 Q65,45 90,90 Z" fill="var(--gold-color)" opacity="0.6" />
+            <path d="M40,85 C42,70 48,65 52,62 C50,60 48,55 48,50 C48,42 54,37 60,39 C64,40 66,44 66,49 C66,55 64,60 61,62 C66,66 70,72 72,85" fill="var(--cream-color)" />
+            <!-- Reaching arm -->
+            <path d="M50,65 Q35,50 30,45" stroke="var(--cream-color)" stroke-width="4" stroke-linecap="round" fill="none" />
+            <!-- Glowing light in the hand -->
+            <circle cx="28" cy="43" r="5" fill="var(--gold-color)" />
+          </svg>
+        </div>
+        <div class="serve-info">
+          <h3>Young Adults</h3>
+          <p class="serve-details">Find clarity, direction, and inner strength as you navigate career choices, relationships, and self-discovery.</p>
+          <a href="https://wa.me/919393997961?text=Hi%2C%20I%20am%20a%20young%20adult%20seeking%20guidance" target="_blank" rel="noopener noreferrer" class="serve-card-whatsapp-btn">Start Chatting →</a>
+        </div>
+      </div>
+
+      <!-- Adults -->
+      <div class="serve-card reveal-slide-in">
+        <div class="serve-illustration-wrapper">
+          <div class="serve-overlay overlay-adult"></div>
+          <!-- Silhouette SVG for Adult -->
+          <svg class="serve-silhouette" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="48" fill="var(--navy-color)" />
+            <!-- Meditating Adult inside nested leaves -->
+            <path d="M50,75 C42,75 35,70 35,62 C35,55 42,48 50,48 C58,48 65,55 65,62 C65,70 58,75 50,75 Z" fill="none" stroke="var(--gold-color)" stroke-width="1.5" />
+            <path d="M38,78 C40,65 46,62 50,61 C48,59 47,56 47,52 C47,46 51,42 56,44 C59,45 61,48 61,52 C61,56 59,59 57,61 C61,63 65,68 67,78" fill="var(--cream-color)" />
+            <!-- Leaves enclosing figure -->
+            <path d="M20,65 Q18,35 48,22 Q35,45 20,65" fill="var(--gold-color)" opacity="0.5" />
+            <path d="M80,65 Q82,35 52,22 Q65,45 80,65" fill="var(--gold-color)" opacity="0.3" />
+          </svg>
+        </div>
+        <div class="serve-info">
+          <h3>Adults</h3>
+          <p class="serve-details">Heal from past burdens, balance stressful careers and family roles, and cultivate peaceful daily habits.</p>
+          <a href="https://wa.me/919393997961?text=Hi%2C%20I%20am%20an%20adult%20looking%20for%20support" target="_blank" rel="noopener noreferrer" class="serve-card-whatsapp-btn">Start Chatting →</a>
+        </div>
+      </div>
+
+      <!-- Senior Citizens -->
+      <div class="serve-card reveal-slide-in">
+        <div class="serve-illustration-wrapper">
+          <div class="serve-overlay overlay-senior"></div>
+          <!-- Silhouette SVG for Senior -->
+          <svg class="serve-silhouette" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="48" fill="var(--navy-color)" />
+            <!-- Senior sitting under Tree of Life -->
+            <!-- Tree trunk and roots -->
+            <path d="M70,85 C68,70 72,60 76,50 C70,55 65,55 60,58" fill="none" stroke="var(--gold-color)" stroke-width="2.5" stroke-linecap="round" />
+            <!-- Leaves / Canopy -->
+            <circle cx="78" cy="40" r="10" fill="var(--gold-color)" opacity="0.6" />
+            <circle cx="68" cy="45" r="8" fill="var(--gold-color)" opacity="0.4" />
+            <circle cx="82" cy="50" r="7" fill="var(--cream-color)" opacity="0.2" />
+            <!-- Silhouette sitting figure reading or reflecting -->
+            <path d="M28,85 C28,70 33,65 37,63 C35,60 33,56 33,51 C33,45 38,40 44,42 C48,43 50,47 50,51 C50,56 48,60 45,63 C50,67 52,72 52,85" fill="var(--cream-color)" />
+          </svg>
+        </div>
+        <div class="serve-info">
+          <h3>Senior Citizens</h3>
+          <p class="serve-details">Share lifetime reflections, process transitions or loss, heal loneliness, and feel profoundly respected and valued.</p>
+          <a href="https://wa.me/919393997961?text=Hi%2C%20I%20am%20a%20senior%20citizen%20and%20would%20like%20to%20talk" target="_blank" rel="noopener noreferrer" class="serve-card-whatsapp-btn">Start Chatting →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What You Can Share Section -->
+  <section id="what-to-share" class="share-section scroll-reveal">
+    <div class="share-container">
+      <div class="share-content-left reveal-left">
+        <span class="section-tagline">Open Your Heart</span>
+        <h2 class="section-title">You Can Share...</h2>
+        <p class="share-intro-text">Our space is fully guarded. You do not have to carry your burdens alone. We are ready to embrace whatever is weighing you down.</p>
+        <div class="share-heart-pulsing-wrapper">
+          <svg class="pulsing-heart-icon" viewBox="0 0 24 24" fill="var(--red-accent)" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+          <span class="heart-pulse-shadow"></span>
+        </div>
+      </div>
+
+      <div class="share-content-right reveal-right">
+        <!-- Staggered animated list -->
+        <ul class="share-staggered-list">
+          <li class="share-list-item"><span class="list-bullet">✦</span> Problems & Challenges</li>
+          <li class="share-list-item"><span class="list-bullet">✦</span> Emotional Struggles</li>
+          <li class="share-list-item"><span class="list-bullet">✦</span> Traumas & Pain</li>
+          <li class="share-list-item"><span class="list-bullet">✦</span> Confusion & Overwhelm</li>
+          <li class="share-list-item"><span class="list-bullet">✦</span> Relationships</li>
+          <li class="share-list-item"><span class="list-bullet">✦</span> Life Transitions</li>
+          <li class="share-list-item"><span class="list-bullet">✦</span> Anything on Your Heart</li>
+        </ul>
+        
+        <div class="share-closing-block">
+          <span class="wave-accent-line"></span>
+          <p class="closing-script">We're here to listen, guide and support you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission/Values Banner Ticker -->
+  <section class="ticker-banner-section">
+    <div class="ticker-gold-divider top"></div>
+    <div class="ticker-wrap">
+      <div class="ticker-track">
+        <!-- Sequence 1 -->
+        <div class="ticker-item"><span class="ticker-heart">❤️</span> Empathy</div>
+        <div class="ticker-divider">✦</div>
+        <div class="ticker-item"><span class="ticker-icon">👥</span> Respect</div>
+        <div class="ticker-divider">✦</div>
+        <div class="ticker-item"><span class="ticker-icon">🛡️</span> Trust</div>
+        <div class="ticker-divider">✦</div>
+        <div class="ticker-item"><span class="ticker-icon">🌿</span> Growth</div>
+        <div class="ticker-divider">✦</div>
+        <div class="ticker-item"><span class="ticker-star">⭐</span> Hope</div>
+        <div class="ticker-divider">✦</div>
+        <div class="ticker-item"><span class="ticker-heart">💛</span> Healing</div>
+        <div class="ticker-divider">✦</div>
+        <div class="ticker-item"><span class="ticker-icon">🏮</span> Light</div>
+        <div class="ticker-divider">✦</div>
+
+        <!-- Sequence 2 (Double to loop without gaps) -->
+        <div class="ticker-item"><span class="ticker-heart">❤️</span> Empathy</div>
+        <div class="ticker-divider">✦</div>
+        <div class="ticker-item"><span class="ticker-icon">👥</span> Respect</div>
+        <div class="ticker-divider">✦</div>
+        <div class="ticker-item"><span class="ticker-icon">🛡️</span> Trust</div>
+        <div class="ticker-divider">✦</div>
+        <div class="ticker-item"><span class="ticker-icon">🌿</span> Growth</div>
+        <div class="ticker-divider">✦</div>
+        <div class="ticker-item"><span class="ticker-star">⭐</span> Hope</div>
+        <div class="ticker-divider">✦</div>
+        <div class="ticker-item"><span class="ticker-heart">💛</span> Healing</div>
+        <div class="ticker-divider">✦</div>
+        <div class="ticker-item"><span class="ticker-icon">🏮</span> Light</div>
+        <div class="ticker-divider">✦</div>
+      </div>
+    </div>
+    <div class="ticker-gold-divider bottom"></div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section scroll-reveal">
+    <div class="contact-card-wrapper">
+      <span class="contact-intro">Let's walk this journey together.</span>
+      <h2 class="contact-label">CONTACT US</h2>
+      
+      <div class="contact-methods-grid">
+        <!-- Call Card -->
+        <div class="contact-method-card phone-card">
+          <div class="method-icon-wrap">
+            <span class="phone-icon-capsule">📞</span>
+          </div>
+          <h3>Call Us</h3>
+          <p>We are just a standard call away. Reach out directly.</p>
+          <div class="phone-ring-container">
+            <a href="tel:9393997961" class="animated-phone-link" aria-label="Call Guiding Light Support">
+              <div class="phone-ripple-ring"></div>
+              <div class="phone-ripple-ring delay-1"></div>
+              <div class="phone-ripple-ring delay-2"></div>
+              <span class="phone-digits">9393997961</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- WhatsApp Card -->
+        <div class="contact-method-card whatsapp-card">
+          <div class="method-icon-wrap">
+            <svg viewBox="0 0 24 24" class="whatsapp-method-svg" fill="#25D366" xmlns="http://www.w3.org/2000/svg">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.966a9.774 9.774 0 0 0-6.973-2.889C6.2 1.01 1.774 5.38 1.77 10.81c-.001 1.73.476 3.41 1.381 4.873l-.992 3.624 3.898-.953zm11.215-6.242c-.3-.15-1.772-.875-2.046-.975-.276-.1-.476-.15-.676.15-.2.3-.775.975-.95 1.175-.175.2-.35.225-.65.075-.3-.15-1.265-.467-2.41-1.485-.89-.795-1.778-1.665-2.078-.175-.3-.018-.462.13-.61.135-.133.3-.35.45-.525.15-.175.2-.3.3-.5.1-.2.05-.375-.025-.525-.075-.15-.676-1.625-.926-2.225-.244-.589-.487-.51-.676-.52-.175-.01-.375-.01-.575-.01-.2 0-.525.075-.8.375-.275.3-1.05 1.025-1.05 2.5 0 1.475 1.075 2.9 1.225 3.1.15.2 2.11 3.22 5.11 4.52.714.31 1.27.495 1.703.633.717.228 1.368.196 1.884.119.575-.085 1.772-.725 2.022-1.425.25-.7.25-1.3 0-1.425-.075-.125-.275-.225-.575-.375z"/>
+            </svg>
+          </div>
+          <h3>Connect on WhatsApp</h3>
+          <p>Start a conversation anytime. We respond with care.</p>
+          <a href="https://wa.me/919393997961" target="_blank" rel="noopener noreferrer" class="contact-whatsapp-btn ripple-green">
+            Open WhatsApp Chat
+          </a>
+          <span class="whatsapp-number">+91 93939 97961</span>
+        </div>
+      </div>
+
+      <p class="contact-subtext">We're just a message away.</p>
+      
+      <!-- International support info -->
+      <div class="contact-global-badge">
+        <svg class="mini-globe-svg" viewBox="0 0 24 24" fill="none" stroke="var(--gold-color)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          <path d="M2 12h20"></path>
+        </svg>
+        <span class="global-text">Open to Everyone. Everywhere in the World.</span>
+      </div>
+
+      <div class="contact-closing-signature">
+        <p class="sig-script">You matter. Your story matters.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Sticky Action Button (WhatsApp / Call) -->
+  <a href="https://wa.me/919393997961" target="_blank" rel="noopener noreferrer" class="floating-sticky-whatsapp" aria-label="Chat with us on WhatsApp">
+    <span class="sticky-ripple"></span>
+    <span class="sticky-ripple delay-1"></span>
+    <!-- WhatsApp SVG Vector -->
+    <svg viewBox="0 0 24 24" class="whatsapp-svg" fill="#FFF" xmlns="http://www.w3.org/2000/svg">
+      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.966a9.774 9.774 0 0 0-6.973-2.889C6.2 1.01 1.774 5.38 1.77 10.81c-.001 1.73.476 3.41 1.381 4.873l-.992 3.624 3.898-.953zm11.215-6.242c-.3-.15-1.772-.875-2.046-.975-.276-.1-.476-.15-.676.15-.2.3-.775.975-.95 1.175-.175.2-.35.225-.65.075-.3-.15-1.265-.467-2.41-1.485-.89-.795-1.49-1.778-1.665-2.078-.175-.3-.018-.462.13-.61.135-.133.3-.35.45-.525.15-.175.2-.3.3-.5.1-.2.05-.375-.025-.525-.075-.15-.676-1.625-.926-2.225-.244-.589-.487-.51-.676-.52-.175-.01-.375-.01-.575-.01-.2 0-.525.075-.8.375-.275.3-1.05 1.025-1.05 2.5 0 1.475 1.075 2.9 1.225 3.1.15.2 2.11 3.22 5.11 4.52.714.31 1.27.495 1.703.633.717.228 1.368.196 1.884.119.575-.085 1.772-.725 2.022-1.425.25-.7.25-1.3 0-1.425-.075-.125-.275-.225-.575-.375z"/>
+    </svg>
+  </a>
+
+  <!-- Wave Divider for Footer -->
+  <div class="footer-wave-container">
+    <svg viewBox="0 0 1440 120" fill="none" class="footer-wave-svg" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,32L60,48C120,64,240,96,360,101.3C480,107,600,85,720,69.3C840,53,960,43,1080,48C1200,53,1320,75,1380,85.3L1440,96L1440,120L1380,120C1320,120,1200,120,1080,120C960,120,840,120,720,120C600,120,480,120,360,120C240,120,120,120,60,120L0,120Z" fill="var(--navy-color)"/>
+    </svg>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer-section">
+    <div class="footer-grid">
+      
+      <!-- Footer Logo & Tagline -->
+      <div class="footer-col branding-col">
+        <div class="footer-logo-row">
+          <svg class="lighthouse-logo-svg small" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="45,80 55,80 53,40 47,40" fill="var(--cream-color)" />
+            <rect x="46" y="32" width="8" height="8" fill="var(--gold-color)" rx="1" />
+            <circle cx="50" cy="36" r="3" fill="#FFF" />
+            <path d="M45 32 Q50 25 55 32 Z" fill="var(--navy-color)" stroke="var(--gold-color)" stroke-width="1" />
+          </svg>
+          <span class="footer-logo-title">Guiding Light</span>
+        </div>
+        <p class="footer-tagline">Because Everyone Deserves to Be Heard.<br>Because Every Heart Deserves Light.</p>
+      </div>
+
+      <!-- Footer Quick Links -->
+      <div class="footer-col links-col">
+        <h4>Navigation</h4>
+        <nav class="footer-links-list">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#who-we-serve">Who We Serve</a>
+          <a href="#what-to-share">What You Can Share</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+
+      <!-- Social and language statement -->
+      <div class="footer-col statement-col">
+        <h4>Our Promise</h4>
+        <p class="footer-promise-text">"Compassion is our language. Care is our promise. You are always welcome here."</p>
+        
+        <!-- Social Placeholder Icons -->
+        <div class="footer-social-row">
+          <a href="https://wa.me/919393997961" target="_blank" rel="noopener noreferrer" class="social-circle-link whatsapp-footer" aria-label="Message us on WhatsApp" title="Message us on WhatsApp">
+            <!-- WhatsApp SVG -->
+            <svg viewBox="0 0 24 24" fill="currentColor" class="social-icon">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.966a9.774 9.774 0 0 0-6.973-2.889C6.2 1.01 1.774 5.38 1.77 10.81c-.001 1.73.476 3.41 1.381 4.873l-.992 3.624 3.898-.953zm11.215-6.242c-.3-.15-1.772-.875-2.046-.975-.276-.1-.476-.15-.676.15-.2.3-.775.975-.95 1.175-.175.2-.35.225-.65.075-.3-.15-1.265-.467-2.41-1.485-.89-.795-1.778-1.665-2.078-.175-.3-.018-.462.13-.61.135-.133.3-.35.45-.525.15-.175.2-.3.3-.5.1-.2.05-.375-.025-.525-.075-.15-.676-1.625-.926-2.225-.244-.589-.487-.51-.676-.52-.175-.01-.375-.01-.575-.01-.2 0-.525.075-.8.375-.275.3-1.05 1.025-1.05 2.5 0 1.475 1.075 2.9 1.225 3.1.15.2 2.11 3.22 5.11 4.52.714.31 1.27.495 1.703.633.717.228 1.368.196 1.884.119.575-.085 1.772-.725 2.022-1.425.25-.7.25-1.3 0-1.425-.075-.125-.275-.225-.575-.375z"/>
+            </svg>
+          </a>
+          <a href="#" class="social-circle-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="social-icon">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a href="#" class="social-circle-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="social-icon">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-bottom">
+      <p>&copy; 2026 Guiding Light. Built with Love and Compassion. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Timed Popup Card -->
+  <div id="whatsapp-timed-popup" class="whatsapp-popup-card" aria-hidden="true">
+    <button class="whatsapp-popup-close" aria-label="Close WhatsApp popup" title="Close popup">&times;</button>
+    <div class="whatsapp-popup-body">
+      <span class="whatsapp-popup-heart">💛</span>
+      <h4>Need someone to talk to?</h4>
+      <p>We're here — right now, on WhatsApp.</p>
+      <a href="https://wa.me/919393997961?text=Hello%20Guiding%20Light%2C%20I%20need%20support" target="_blank" rel="noopener noreferrer" class="whatsapp-popup-btn">
+        <svg viewBox="0 0 24 24" class="popup-whatsapp-svg" fill="#FFF" xmlns="http://www.w3.org/2000/svg">
+          <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.966a9.774 9.774 0 0 0-6.973-2.889C6.2 1.01 1.774 5.38 1.77 10.81c-.001 1.73.476 3.41 1.381 4.873l-.992 3.624 3.898-.953zm11.215-6.242c-.3-.15-1.772-.875-2.046-.975-.276-.1-.476-.15-.676.15-.2.3-.775.975-.95 1.175-.175.2-.35.225-.65.075-.3-.15-1.265-.467-2.41-1.485-.89-.795-1.778-1.665-2.078-.175-.3-.018-.462.13-.61.135-.133.3-.35.45-.525.15-.175.2-.3.3-.5.1-.2.05-.375-.025-.525-.075-.15-.676-1.625-.926-2.225-.244-.589-.487-.51-.676-.52-.175-.01-.375-.01-.575-.01-.2 0-.525.075-.8.375-.275.3-1.05 1.025-1.05 2.5 0 1.475 1.075 2.9 1.225 3.1.15.2 2.11 3.22 5.11 4.52.714.31 1.27.495 1.703.633.717.228 1.368.196 1.884.119.575-.085 1.772-.725 2.022-1.425.25-.7.25-1.3 0-1.425-.075-.125-.275-.225-.575-.375z"/>
+        </svg>Open WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
